@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../CRUD_WithArch_NTier.BLL/CRUD_WithArch_NTier.BLL.csproj" />
+  <Project Path="../CRUD_WithArch_NTier.DAL/CRUD_WithArch_NTier.DAL.csproj" />
+  <Project Path="CRUD_WithArch_NTier.PL.csproj" />
+</Solution>
